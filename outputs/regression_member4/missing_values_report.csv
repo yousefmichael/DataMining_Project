@@ -1,0 +1,11 @@
+Feature,Missing_Before,Missing_%,Imputed_Mean_Value,Missing_After
+T1,11,0.22,21.7191,0
+RH_1,15,0.3,40.3676,0
+T2,18,0.36,20.3961,0
+RH_2,21,0.42,40.4751,0
+T6,24,0.48,8.0589,0
+T_out,26,0.52,7.5166,0
+Press_mm_hg,29,0.58,755.4268,0
+RH_out,34,0.68,79.8034,0
+Windspeed,39,0.78,4.0271,0
+Visibility,48,0.96,38.4267,0

@@ -1,0 +1,10 @@
+Metric,Before_Cleaning,After_Cleaning,Notes
+Total Rows,5120,5000,"Removed 120 exact duplicates; 5,000 unique rows preserved (within 4k-6k target)"
+Total Columns,29,31,"Dropped raw 'date'; added 'hour', 'day_of_week', 'is_weekend'"
+Exact Duplicate Rows,120,0,Removed via df.drop_duplicates()
+Missing Values (NaN),265,0,Imputed 265 NaNs across 10 sensors via SimpleImputer(strategy='mean') (Lab 2&3)
+Appliances Min / Max (Wh),10.0 / 840.0,10.0 / 175.0,515 spikes > 175.0 Wh capped at upper IQR fence
+Appliances Mean / Std (Wh),95.51 / 97.98,78.28 / 42.29,Variance stabilized for OLS Linear Regression (Lab 5)
+Appliances Skewness,3.4341,1.1826,Right-skewness reduced from 3.43 to 1.18
+Continuous Sensor Values Capped,1991,0,All continuous sensor readings bounded within 1.5*IQR fences
+lights Column Non-Zero Rows,1157,1157,Preserved unchanged (76.86% zeros -> IQR=0)
