@@ -1,0 +1,7 @@
+customer,model,predicted,P(churn)
+High-risk profile,KNN,Yes,0.867
+Medium-risk profile,KNN,No,0.307
+Low-risk profile,KNN,No,0.087
+High-risk profile,GaussianNB,Yes,0.746
+Medium-risk profile,GaussianNB,No,0.301
+Low-risk profile,GaussianNB,No,0.176
