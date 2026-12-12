@@ -1,0 +1,25 @@
+{
+  "input_file": "outputs/regression_member4/energydata_cleaned_member4.csv",
+  "input_rows": 5000,
+  "features_after_dropping_rv1_rv2": 28,
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "test_size": 0.2,
+  "random_state": 42,
+  "selected_feature_count": 10,
+  "selected_features": [
+    "hour",
+    "lights",
+    "RH_out",
+    "T2",
+    "T6",
+    "RH_8",
+    "T_out",
+    "RH_6",
+    "T3",
+    "T1"
+  ],
+  "scaling": "StandardScaler fitted on X_train only; applied to X_test",
+  "cross_validation": "5-fold shuffled KFold on training partition; LinearRegression baseline in Pipeline",
+  "mean_cv_r2": 0.2183831858868513
+}
