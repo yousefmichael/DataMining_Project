@@ -1,0 +1,81 @@
+{
+  "member": "Member 6 \u2014 Modeling, Metrics & Prediction Lead",
+  "input_handoff_dir": "outputs/regression_member5",
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "selected_features": [
+    "hour",
+    "lights",
+    "RH_out",
+    "T2",
+    "T6",
+    "RH_8",
+    "T_out",
+    "RH_6",
+    "T3",
+    "T1"
+  ],
+  "top_predictor_simple_lr": "hour",
+  "simple_lr_raw_equation": {
+    "intercept_wh": 53.5999,
+    "slope_wh_per_hour": 2.1385
+  },
+  "best_dt_cv_params": {
+    "max_depth": 10,
+    "min_samples_leaf": 20
+  },
+  "best_model_by_test_r2": "Random Forest Regressor (200 trees)",
+  "metrics": [
+    {
+      "Model": "Simple Linear Regression (hour)",
+      "Features": 1,
+      "Train_R2": 0.1228362943767386,
+      "CV5_R2_Mean": 0.12092122340763448,
+      "Test_MSE": 1458.5411765376966,
+      "Test_RMSE": 38.19085200067808,
+      "Test_MAE": 28.195037602038354,
+      "Test_R2": 0.12552606446309944
+    },
+    {
+      "Model": "Multiple Linear Regression (Top 10)",
+      "Features": 10,
+      "Train_R2": 0.22334792633005862,
+      "CV5_R2_Mean": 0.2183831858868513,
+      "Test_MSE": 1281.364378788719,
+      "Test_RMSE": 35.79615033475973,
+      "Test_MAE": 27.220842330985747,
+      "Test_R2": 0.23175309055307536
+    },
+    {
+      "Model": "Decision Tree (Default, Unpruned)",
+      "Features": 10,
+      "Train_R2": 1.0,
+      "CV5_R2_Mean": 0.10426277918058391,
+      "Test_MSE": 1447.05,
+      "Test_RMSE": 38.04011040993441,
+      "Test_MAE": 22.95,
+      "Test_R2": 0.13241564326451716
+    },
+    {
+      "Model": "Decision Tree (CV-Tuned: depth=10, leaf=20)",
+      "Features": 10,
+      "Train_R2": 0.4999576560067299,
+      "CV5_R2_Mean": 0.35127161994690115,
+      "Test_MSE": 1069.725443229006,
+      "Test_RMSE": 32.70665747564257,
+      "Test_MAE": 22.912111625989105,
+      "Test_R2": 0.35864202304867376
+    },
+    {
+      "Model": "Random Forest Regressor (200 trees)",
+      "Features": 10,
+      "Train_R2": 0.9382747759231219,
+      "CV5_R2_Mean": 0.5091239824087677,
+      "Test_MSE": 701.21777,
+      "Test_RMSE": 26.480516800092854,
+      "Test_MAE": 18.1292,
+      "Test_R2": 0.5795822066155698
+    }
+  ],
+  "new_readings_count": 5
+}
