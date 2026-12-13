@@ -14,5 +14,15 @@ Team Size: 8 Members (3 Mini-Teams: 3 + 3 + 2)
 - `datasets/` — Full benchmark CSVs, `*_5k.csv` samples (4k–6k rows), and `dataset_links.txt` with verified sources & citations
 - `Data_Mining_Project_Documentation.docx` — Full Word documentation (team split, dataset details, pipeline & references)
 
+## Quick Start — Run All Notebooks in One Click
+1. Clone or download this repository.
+2. **Windows:** Double-click **`run_all_notebooks.bat`** in the project root folder.  
+   *(It automatically finds Python 3, installs any missing packages from `requirements.txt` into a local `.venv` if needed, executes all 3 notebooks sequentially, saves every chart/CSV under `outputs/`, and opens all 3 executed notebooks live in Jupyter Notebook in your browser.)*
+3. **macOS / Linux (or terminal):** Run `python3 run_all_notebooks.py` (or `python3 run_all_notebooks.py --no-jupyter` to run headless).
+
+## Final Documentation
+- `Final_Data_Mining_Project_Report.docx` — Complete formatted Word report with all 31 embedded diagrams & metric tables
+- `FINAL_PROJECT_DOCUMENTATION.md` — Full GitHub Markdown report with architecture diagram & all 31 visuals
+
 ## Dataset References
 See `datasets/dataset_links.txt` and `Data_Mining_Project_Documentation.docx` for verified UCI, Kaggle, and GitHub links and academic citations.
